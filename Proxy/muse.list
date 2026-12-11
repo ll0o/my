@@ -1,0 +1,9 @@
+# Muse 主站与核心服务
+DOMAIN-SUFFIX,muse.ai
+
+# Meta 账号认证与关联基础设施（登录/鉴权必需）
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
