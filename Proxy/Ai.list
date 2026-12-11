@@ -1,23 +1,114 @@
-# 内容：OpenAi Bard anthropic
-# 域名关键字匹配
-# DOMAIN-KEYWORD,openai
-# DOMAIN-KEYWORD,anthropic
-# DOMAIN-KEYWORD,Claude
-# 域名后缀匹配
-# DOMAIN,copilot.microsoft.com
-# DOMAIN-SUFFIX,bing.com
+# === OpenAI / Claude / Copilot 补充兜底 ===
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,githubcopilot.com
 
-# Grok
+# === Google Gemini / AI Studio / Labs / Antigravity / Cloud Code ===
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,labs.google.com
+DOMAIN-SUFFIX,jules.google.com
+DOMAIN-SUFFIX,opal.google
+DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN-SUFFIX,idx.google.com
+DOMAIN-SUFFIX,studio.firebase.google.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,proactivebackend-pa.googleapis.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,waa-pa.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,discoveryengine.googleapis.com
+DOMAIN-KEYWORD,antigravity
+
+# === Grok / xAI ===
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
 
-# adobe
+# === 对话 / 搜索 / Agent ===
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,cohere.ai
+DOMAIN-SUFFIX,genspark.ai
+DOMAIN-SUFFIX,felo.ai
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manus.space
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,1min.ai
+
+# === AI 编程 / IDE / API 聚合 ===
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,windsurf.ai
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,devin.ai
+DOMAIN-SUFFIX,cognition.ai
+DOMAIN-SUFFIX,augmentcode.com
+DOMAIN-SUFFIX,trae.ai
+DOMAIN-SUFFIX,replit.com
+
+# === AI 绘图 / 视频 / 音频 ===
 DOMAIN-SUFFIX,express.adobe.com
 DOMAIN-SUFFIX,firefly.adobe.com
-DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,firefly-api.adobe.io
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,ideogram.ai
+DOMAIN-SUFFIX,civitai.com
+DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,recraft.ai
+DOMAIN-SUFFIX,krea.ai
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,klingai.com
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,hailuoai.video
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,udio.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,heygen.com
 
-# perplexity
-DOMAIN-SUFFIX,perplexity.ai
-
-# 1minai
-DOMAIN-SUFFIX,app.1min.ai
+# === AI 办公 / 自动化 ===
+DOMAIN-SUFFIX,gamma.app
+DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,n8n.io
+DOMAIN-SUFFIX,notta.ai
+DOMAIN-SUFFIX,jasper.ai
