@@ -634,5 +634,14 @@ DOMAIN-SUFFIX,clawapi.vip
 DOMAIN-SUFFIX,app.grunkr.com
 DOMAIN-SUFFIX,grunkr.com
 
-# 四方
-DOMAIN-SUFFIX,szfang.com
+# 四方接码
+DOMAIN-SUFFIX,sms-szfang.com
+DOMAIN-SUFFIX,sz-fang.cc
+DOMAIN-SUFFIX,sms-sfang.com
+DOMAIN-SUFFIX,szfangsms.net
+DOMAIN-SUFFIX,sifangsms.com
+DOMAIN-SUFFIX,szfang.tw
+DOMAIN-KEYWORD,szfang
+DOMAIN-KEYWORD,sz-fang
+DOMAIN-KEYWORD,sms-sfang
+DOMAIN-KEYWORD,sifangsms
