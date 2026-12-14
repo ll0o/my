@@ -612,18 +612,16 @@ DOMAIN-SUFFIX,endless.ink
 DOMAIN-SUFFIX,endless.com
 DOMAIN-SUFFIX,sms-endless.com
 DOMAIN-SUFFIX,um.sms-endless.ink
-
-# 蜂窝云手机
-DOMAIN-SUFFIX,www.fwysj.com
-DOMAIN-SUFFIX,app.upay.ink
-
-# element
 DOMAIN-SUFFIX,chat.sms-endless.ink
 DOMAIN-SUFFIX,sms-endless.com
 DOMAIN-SUFFIX,meet.element.io
 DOMAIN-SUFFIX,telemetry.transcend.io
 DOMAIN-SUFFIX,um.sms-endless.ink
 DOMAIN-SUFFIX,app.element.io
+
+# 蜂窝云手机
+DOMAIN-SUFFIX,www.fwysj.com
+DOMAIN-SUFFIX,app.upay.ink
 
 # element
 DOMAIN-SUFFIX,bf6-mp-cgw.ops.dice.se
@@ -635,3 +633,6 @@ DOMAIN-SUFFIX,clawapi.vip
 # 光氪
 DOMAIN-SUFFIX,app.grunkr.com
 DOMAIN-SUFFIX,grunkr.com
+
+# 四方
+DOMAIN-SUFFIX,szfang.com
