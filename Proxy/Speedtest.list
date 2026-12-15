@@ -1,14 +1,80 @@
-# Ookla Speedtest（含测速节点域名）
+# ==========================================
+# 通用关键词（覆盖绝大多数运营商与 VPS 测速节点）
+# ==========================================
+DOMAIN-KEYWORD,speedtest
+
+# ==========================================
+# Ookla Speedtest 及其测速服务器
+# ==========================================
 DOMAIN-SUFFIX,speedtest.net
 DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN-SUFFIX,ookla.com
+DOMAIN-SUFFIX,cdnst.net
+DOMAIN-SUFFIX,speedtest.co
 
+# ==========================================
+# 国际主流测速平台
+# ==========================================
 # Cloudflare Speedtest
 DOMAIN,speed.cloudflare.com
 
-# Fast.com（注：实际测速流量走 Netflix 的 nflxvideo.net，若需完整走测速组可按需取消下行注释）
+# Fast.com（注：实际测速流量走 Netflix 的 nflxvideo.net，取消注释会导致看剧也走测速组）
 DOMAIN-SUFFIX,fast.com
 # DOMAIN-SUFFIX,nflxvideo.net
 
-# 国内测速（按需保留）
+# nPerf
+DOMAIN-SUFFIX,nperf.com
+DOMAIN-SUFFIX,nperf.net
+
+# Google Fiber / M-Lab（Google 搜索内置测速底层）
+DOMAIN,speed.googlefiber.net
+DOMAIN-SUFFIX,measurementlab.net
+DOMAIN-SUFFIX,measurement-lab.org
+
+# LibreSpeed / OpenSpeedTest（开源自建常用）
+DOMAIN-SUFFIX,librespeed.org
+DOMAIN-SUFFIX,openspeedtest.com
+
+# Waveform（缓冲膨胀 Bufferbloat 与抖动测速）
+DOMAIN-SUFFIX,waveform.com
+
+# 其他老牌国际测速
+DOMAIN-SUFFIX,speedof.me
+DOMAIN-SUFFIX,testmy.net
+DOMAIN-SUFFIX,speedsmart.net
+DOMAIN-SUFFIX,meter.net
+DOMAIN-SUFFIX,opensignal.com
+
+# ==========================================
+# 延迟 / 路由 / 丢包检测工具
+# ==========================================
+DOMAIN-SUFFIX,ping.pe
+DOMAIN-SUFFIX,cloudping.info
+DOMAIN-SUFFIX,itdog.cn
+DOMAIN-SUFFIX,boce.com
+
+# ==========================================
+# 国内常用测速平台
+# ==========================================
+# 测速网
 DOMAIN-SUFFIX,speedtest.cn
+DOMAIN-SUFFIX,feisu.com
+DOMAIN-SUFFIX,taospeed.com
+
+# 中科大 / 清华测速
+DOMAIN,test.ustc.edu.cn
+DOMAIN,test6.ustc.edu.cn
+DOMAIN,speed.tsinghua.edu.cn
+
+# 全球网测 / 花瓣测速
+DOMAIN-SUFFIX,cesu.net
+DOMAIN,speed.hicloud.com
+
+# ==========================================
+# 日本本地常用测速（测日本家宽参考）
+# ==========================================
+# USEN Gate 02 / みんそく / Radish
+DOMAIN,speedtest.gate02.ne.jp
+DOMAIN-SUFFIX,minsoku.net
+DOMAIN-SUFFIX,studio-radish.com
