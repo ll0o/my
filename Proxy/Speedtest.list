@@ -1,0 +1,14 @@
+# Ookla Speedtest（含测速节点域名）
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,ooklaserver.net
+DOMAIN-SUFFIX,speedtestcustom.com
+
+# Cloudflare Speedtest
+DOMAIN,speed.cloudflare.com
+
+# Fast.com（注：实际测速流量走 Netflix 的 nflxvideo.net，若需完整走测速组可按需取消下行注释）
+DOMAIN-SUFFIX,fast.com
+# DOMAIN-SUFFIX,nflxvideo.net
+
+# 国内测速（按需保留）
+DOMAIN-SUFFIX,speedtest.cn
